@@ -1,0 +1,78 @@
+<!doctype html><html lang='ru'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>Техническое задание — Ладога</title><style>
+:root{--ink:#15140f;--mut:#6b6b63;--line:#e7e7e0;--green:#1f9d57;--lime:#8fd000;--bg:#fff;--panel:#f6f7f3}
+*{box-sizing:border-box}body{margin:0;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Inter,Arial,sans-serif;color:var(--ink);line-height:1.6;font-size:16px;background:#fff}
+.wrap{max-width:980px;margin:0 auto;padding:0 28px}
+a{color:var(--green)}
+h1{font-size:40px;font-weight:800;letter-spacing:-.5px;margin:0 0 8px}
+h2{font-size:26px;font-weight:800;margin:30px 0 10px;border-bottom:2px solid var(--green);padding-bottom:6px}
+h3{font-size:20px;margin:22px 0 6px}h4{font-size:17px;margin:16px 0 4px}
+table{width:100%;border-collapse:collapse;margin:12px 0;font-size:14.5px}
+th,td{border-bottom:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+th{background:var(--panel);text-transform:uppercase;font-size:12px;letter-spacing:.04em;color:var(--mut)}
+blockquote{border-left:3px solid var(--lime);background:#fbfdf6;margin:10px 0;padding:8px 16px;color:#444}
+code{background:var(--panel);padding:1px 5px;border-radius:4px;font-size:90%}
+hr{border:0;border-top:1px solid var(--line);margin:22px 0}
+ul{padding-left:22px}
+.sitehdr{position:sticky;top:0;z-index:30;background:rgba(255,255,255,.97);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);transition:box-shadow .2s ease;margin-bottom:18px}
+.sitehdr .in{max-width:980px;margin:0 auto;padding:14px 28px;display:flex;align-items:center;justify-content:space-between;gap:18px;transition:padding .2s ease}
+.sitehdr.scrolled .in{padding:7px 28px}
+.sitehdr.scrolled{box-shadow:0 2px 12px rgba(0,0,0,.06)}
+.sitehdr .logo{height:26px;display:block;transition:height .2s ease}
+.sitehdr.scrolled .logo{height:18px}
+.sitehdr .nav{display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center}
+.sitehdr .nav a{color:var(--mut);text-decoration:none;font-size:13.5px;font-weight:600;white-space:nowrap}
+.sitehdr .nav a:hover{color:var(--green)}
+.sitehdr .nav a.pri{color:#fff;background:var(--green);padding:6px 12px;border-radius:8px}.sitehdr .nav a.pri:hover{color:#fff;background:#17834a}
+</style></head><body><div class='sitehdr'><div class='in'><a href='../index.html'><img class='logo' src='../img/archidigital.svg' alt='ARCHIDIGITAL'></a><div class='nav'><a href='../index.html'>← Хаб проекта</a><a class='pri' href='../zapiska.docx'>Записка DOCX</a></div></div></div><div class='wrap'><h1>Техническое задание — медиа-усиление парка «Олега Вещего» (Старая Ладога)</h1>
+<p>Версия 0.1 · 2026-06-02 · черновик, уточняется после <code>/ladoga-analysis</code> и <code>/deep-research</code>.</p>
+<h2>1. Контекст и роль</h2>
+<ul>
+<li><b>Объект:</b> археологический парк-музей «Олега Вещего», с. Старая Ладога, Волховский р-н, Лен. обл.</li>
+<li><b>Базовая концепция:</b> АБ «Студия 44» + IRIS EXPERT (2026), 33 листа.</li>
+<li><b>Наша роль:</b> концепция и продюсирование медиа/интерактивной экспозиции + кураторская упаковка конкурсной подачи.</li>
+<li><b>Цель:</b> победа в конкурсе.</li>
+</ul>
+<h2>2. Задачи (что должны произвести)</h2>
+<p>1. <b>Аналитика концепции</b> — независимый разбор: где концепция сильна, где уязвима перед жюри, какие пробелы закрываем мы.</p>
+<p>2. <b>Медиа-программа парка</b> — система инсталляций по зонам, связанная сквозным нарративом «путешествие во времени»; для каждой: смысл, контент, тип интерактива, тех-решение, опыт посетителя.</p>
+<p>3. <b>Продакшн-обоснование</b> — стек, оборудование (BOM), смета по диапазонам, сроки, команда, эксплуатация, риски. Цель — доказуемое «это реально построить».</p>
+<p>4. <b>Кураторская записка</b> — художественное и наследийное обоснование, соответствие критериям жюри и музейным стандартам.</p>
+<p>5. <b>Подача</b> — финальный дек/PDF, согласованный с фирстилем (паттерн артефактов).</p>
+<h2>3. Содержательные требования</h2>
+<h3>3.1 Нарратив</h3>
+<ul>
+<li>Сквозная драматургия маршрута: вход «Начало» → зоны → променад «Скрижаль времени» → сопки (созерцание) → возвратный путь по житию Олега Вещего.</li>
+<li>Каждая медиа-точка раскрывает зону и связывает её с ранее пройденными «по-новому».</li>
+<li>Историческая достоверность: археология Старой Ладоги, дохристианский/раннесредневековый слой — <b>факты проверять</b>, не выдумывать.</li>
+</ul>
+<h3>3.2 Зоны под медиа-проработку</h3>
+<p>Лес · Сад · Поле · Лабиринт · Болото · Селение · Выгон · променад «Скрижаль времени» · павильон «Начало» (мультимедиа-экспозиция + амфитеатр).</p>
+<p>Приоритет зон определяется в <code>/ladoga-analysis</code> (по эффекту на жюри / бюджету / уникальности).</p>
+<h3>3.3 Технологические принципы</h3>
+<ul>
+<li>Палитра решений: проекции (в т.ч. mapping), AR/мобильный гид, интерактивные сенсорные инсталляции, звук/саунд-скейп, генеративный/AI-контент, LED — выбор под задачу зоны, не «технология ради технологии».</li>
+<li><b>Деликатность к памятнику:</b> в зоне сопок — никакого вмешательства, разрушающего ландшафт; медиа допустимо только неинвазивное (свет/звук/AR без капитального строительства). Соответствие охранному статусу ОКН.</li>
+<li>Эксплуатация в северном климате (улица, влажность, мороз, межсезонье), вандалозащищённость, ремонтопригодность.</li>
+<li>Круглогодичность и сценарии «день/ночь/межсезонье».</li>
+</ul>
+<h2>4. Ограничения</h2>
+<ul>
+<li>Археологический объект федерального значения → согласования, минимальное вмешательство.</li>
+<li>Бюджет конкурсной стадии: концепт + обоснование (без закупки оборудования сейчас).</li>
+<li>Все цифры/аналоги/нормы — с проверяемым источником и датой.</li>
+</ul>
+<h2>5. Критерии приёмки (внутренние)</h2>
+<ul>
+<li>Каждая зона: ≥1 проработанный медиа-концепт со связью «смысл↔контент↔технология↔опыт».</li>
+<li>Каждая инсталляция: продакшн-строка (стек, диапазон бюджета, срок, риск).</li>
+<li>Нарратив проходит насквозь без разрывов; кураторская записка отвечает на предполагаемые вопросы жюри.</li>
+<li>Подача собрана в фирстиле и читается за 5–7 минут защиты.</li>
+</ul>
+<h2>6. Открытые вопросы (заполнить с заказчиком)</h2>
+<ul>
+<li>В1. Формат и критерии конкретного конкурса, состав жюри, дедлайн, регламент подачи?</li>
+<li>В2. Бюджетная вилка на медиа-составляющую (CAPEX) и горизонт реализации?</li>
+<li>В3. Кто заказчик/балансодержатель парка, какой охранный регламент сопок?</li>
+<li>В4. Что из медиа уже зафиксировано Студией 44 как обязательное, а где у нас свобода?</li>
+</ul>
+<blockquote>⚠️ Блок 6 — гейт: продакшн-цифры и платные генерации не финализируем, пока нет ответов В1–В4.</blockquote></div><script>(function(){var h=document.querySelector('.sitehdr');if(!h)return;function f(){h.classList.toggle('scrolled',window.scrollY>24);}addEventListener('scroll',f,{passive:true});f();})();</script></body></html>

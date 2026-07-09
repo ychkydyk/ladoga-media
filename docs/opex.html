@@ -1,0 +1,60 @@
+<!doctype html><html lang='ru'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>OPEX / TCO + фазирование — Ладога</title><style>
+:root{--ink:#15140f;--mut:#6b6b63;--line:#e7e7e0;--green:#1f9d57;--lime:#8fd000;--bg:#fff;--panel:#f6f7f3}
+*{box-sizing:border-box}body{margin:0;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Inter,Arial,sans-serif;color:var(--ink);line-height:1.6;font-size:16px;background:#fff}
+.wrap{max-width:980px;margin:0 auto;padding:0 28px}
+a{color:var(--green)}
+h1{font-size:40px;font-weight:800;letter-spacing:-.5px;margin:0 0 8px}
+h2{font-size:26px;font-weight:800;margin:30px 0 10px;border-bottom:2px solid var(--green);padding-bottom:6px}
+h3{font-size:20px;margin:22px 0 6px}h4{font-size:17px;margin:16px 0 4px}
+table{width:100%;border-collapse:collapse;margin:12px 0;font-size:14.5px}
+th,td{border-bottom:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+th{background:var(--panel);text-transform:uppercase;font-size:12px;letter-spacing:.04em;color:var(--mut)}
+blockquote{border-left:3px solid var(--lime);background:#fbfdf6;margin:10px 0;padding:8px 16px;color:#444}
+code{background:var(--panel);padding:1px 5px;border-radius:4px;font-size:90%}
+hr{border:0;border-top:1px solid var(--line);margin:22px 0}
+ul{padding-left:22px}
+.sitehdr{position:sticky;top:0;z-index:30;background:rgba(255,255,255,.97);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);transition:box-shadow .2s ease;margin-bottom:18px}
+.sitehdr .in{max-width:980px;margin:0 auto;padding:14px 28px;display:flex;align-items:center;justify-content:space-between;gap:18px;transition:padding .2s ease}
+.sitehdr.scrolled .in{padding:7px 28px}
+.sitehdr.scrolled{box-shadow:0 2px 12px rgba(0,0,0,.06)}
+.sitehdr .logo{height:26px;display:block;transition:height .2s ease}
+.sitehdr.scrolled .logo{height:18px}
+.sitehdr .nav{display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center}
+.sitehdr .nav a{color:var(--mut);text-decoration:none;font-size:13.5px;font-weight:600;white-space:nowrap}
+.sitehdr .nav a:hover{color:var(--green)}
+.sitehdr .nav a.pri{color:#fff;background:var(--green);padding:6px 12px;border-radius:8px}.sitehdr .nav a.pri:hover{color:#fff;background:#17834a}
+</style></head><body><div class='sitehdr'><div class='in'><a href='../index.html'><img class='logo' src='../img/archidigital.svg' alt='ARCHIDIGITAL'></a><div class='nav'><a href='../index.html'>← Хаб проекта</a><a class='pri' href='../zapiska.docx'>Записка DOCX</a></div></div></div><div class='wrap'><h1>OPEX / TCO и фазирование (Phase-0 пилот)</h1>
+<p>Дата: 2026-06-02. Дополнение к смете 3 тиров (<a href="BUDGET_3TIERS.md" target="_blank">BUDGET_3TIERS.md</a>). Все цифры оценочные [Д], уточняются вендор-котировками (см. гейт-чеклист). Считается только наша медиа+ПО часть.</p>
+<h2>OPEX (годовая стоимость владения)</h2>
+<table><tr><th>Статья</th><th>Лайт</th><th>База</th><th>Флагман</th></tr>
+<tr><td>Электроэнергия (эко-свет, серверы)</td><td>~2–3</td><td>~5–7</td><td>~9–12</td></tr>
+<tr><td>ТО + замена ресурса (проекторы/LED/лампы, IP-узлы)</td><td>~5–6</td><td>~11–14</td><td>~18–24</td></tr>
+<tr><td>Обновление контента (сцены, фильм, AR)</td><td>~4–6</td><td>~9–13</td><td>~16–22</td></tr>
+<tr><td>ПО-лицензии + удалённый мониторинг 24/7</td><td>~2–3</td><td>~4–6</td><td>~7–10</td></tr>
+<tr><td>Персонал (1–3 чел.: инженер/контент/координатор)</td><td>~3–4</td><td>~6–10</td><td>~10–14</td></tr>
+<tr><td><b>ИТОГО OPEX/год, млн ₽</b></td><td><b>~16–22</b></td><td><b>~35–50</b></td><td><b>~60–80</b></td></tr>
+</table>
+<p>OPEX ≈ 8–11% CAPEX/год — типично для уличных медиасистем северного климата (выше музейного из-за погоды/вандало-фактора).</p>
+<h2>TCO за 5 лет (CAPEX + 5×OPEX, ориентир)</h2>
+<table><tr><th>Тир</th><th>CAPEX</th><th>5×OPEX</th><th><b>TCO 5 лет</b></th></tr>
+<tr><td>Лайт</td><td>~200</td><td>~90–110</td><td><b>~290–310 млн ₽</b></td></tr>
+<tr><td>База</td><td>~450</td><td>~190–250</td><td><b>~640–700 млн ₽</b></td></tr>
+<tr><td>Флагман</td><td>~700</td><td>~320–400</td><td><b>~1.02–1.10 млрд ₽</b></td></tr>
+</table>
+<h2>Фазирование</h2>
+<p><b>Phase-0 — Пилот (≈30–50 млн ₽, 2–3 мес).</b> Цель — быстрый видимый результат и снятие рисков до полного разворачивания.</p>
+<ul>
+<li>«Скрижаль-Лайт» на ключевом отрезке набережной (световая хронолента + направленный звук).</li>
+<li>Один портал павильона (нейрозеркало GenMirror как живое демо — можно привезти и на очную презентацию жюри).</li>
+<li>Замер метрик (dwell time, отклик), обкатка эко-режима и согласований ОКН на малом участке.</li>
+</ul>
+<p><b>Phase-1 — Лайт (полный, 6–9 мес):</b> ядро маршрута (павильон-порог + сквозной AR-гид + Скрижаль + береговая базовая).</p>
+<p><b>Phase-2 — База (10–14 мес):</b> фотореалистичный AR, протяжённая Скрижаль, точечные медиа по зонам, береговая развёрнутая.</p>
+<p><b>Phase-3 — Флагман (16–22 мес):</b> AR по всем зонам, премиум-Скрижаль 24/7, событийный амфитеатр, единая R&amp;D-платформа.</p>
+<p>Каждая фаза самодостаточна и наращиваема — парк работает уже после Phase-1, не дожидаясь полного бюджета.</p>
+<h2>Сезонность (северный климат)</h2>
+<ul>
+<li><b>Круглый год:</b> павильон (крытый), Скрижаль-свет, направленный звук, AR-гид, береговой свет (зимой — раньше включается, короткий день = плюс для вечернего сценария).</li>
+<li><b>Сезонные/событийные:</b> дрон-сцены, водяной экран (демонтаж на лёд/паводок), уличные тактильные станции.</li>
+<li>Винтеризация: класс IP65+, морозостойкие корпуса с обогревом, демонтируемые узлы у воды; план сезонного обслуживания в OPEX.</li>
+</ul></div><script>(function(){var h=document.querySelector('.sitehdr');if(!h)return;function f(){h.classList.toggle('scrolled',window.scrollY>24);}addEventListener('scroll',f,{passive:true});f();})();</script></body></html>

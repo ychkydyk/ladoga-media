@@ -1,0 +1,62 @@
+<!doctype html><html lang='ru'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>Идеи команды — Ладога</title><style>
+:root{--ink:#15140f;--mut:#6b6b63;--line:#e7e7e0;--green:#1f9d57;--lime:#8fd000;--bg:#fff;--panel:#f6f7f3}
+*{box-sizing:border-box}body{margin:0;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Inter,Arial,sans-serif;color:var(--ink);line-height:1.6;font-size:16px;background:#fff}
+.wrap{max-width:980px;margin:0 auto;padding:0 28px}
+a{color:var(--green)}
+h1{font-size:40px;font-weight:800;letter-spacing:-.5px;margin:0 0 8px}
+h2{font-size:26px;font-weight:800;margin:30px 0 10px;border-bottom:2px solid var(--green);padding-bottom:6px}
+h3{font-size:20px;margin:22px 0 6px}h4{font-size:17px;margin:16px 0 4px}
+table{width:100%;border-collapse:collapse;margin:12px 0;font-size:14.5px}
+th,td{border-bottom:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+th{background:var(--panel);text-transform:uppercase;font-size:12px;letter-spacing:.04em;color:var(--mut)}
+blockquote{border-left:3px solid var(--lime);background:#fbfdf6;margin:10px 0;padding:8px 16px;color:#444}
+code{background:var(--panel);padding:1px 5px;border-radius:4px;font-size:90%}
+hr{border:0;border-top:1px solid var(--line);margin:22px 0}
+ul{padding-left:22px}
+.sitehdr{position:sticky;top:0;z-index:30;background:rgba(255,255,255,.97);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);transition:box-shadow .2s ease;margin-bottom:18px}
+.sitehdr .in{max-width:980px;margin:0 auto;padding:14px 28px;display:flex;align-items:center;justify-content:space-between;gap:18px;transition:padding .2s ease}
+.sitehdr.scrolled .in{padding:7px 28px}
+.sitehdr.scrolled{box-shadow:0 2px 12px rgba(0,0,0,.06)}
+.sitehdr .logo{height:26px;display:block;transition:height .2s ease}
+.sitehdr.scrolled .logo{height:18px}
+.sitehdr .nav{display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center}
+.sitehdr .nav a{color:var(--mut);text-decoration:none;font-size:13.5px;font-weight:600;white-space:nowrap}
+.sitehdr .nav a:hover{color:var(--green)}
+.sitehdr .nav a.pri{color:#fff;background:var(--green);padding:6px 12px;border-radius:8px}.sitehdr .nav a.pri:hover{color:#fff;background:#17834a}
+</style></head><body><div class='sitehdr'><div class='in'><a href='../index.html'><img class='logo' src='../img/archidigital.svg' alt='ARCHIDIGITAL'></a><div class='nav'><a href='../index.html'>← Хаб проекта</a><a class='pri' href='../zapiska.docx'>Записка DOCX</a></div></div></div><div class='wrap'><h1>Идеи команды — банк (живой документ)</h1>
+<p>Дата создания: 2026-06-02. Источник: команда (созвон/переписка). Статус-обновление — автоматически при поступлении новых данных (см. правило авто-актуализации в <a href="../CLAUDE.md" target="_blank">CLAUDE.md</a>).</p>
+<p>Назначение: идеи к применению в парке «Олега Вещего». Доращиваются до готовых решений в концептах (мульти-агентный прогон) и идут в финальную деку.</p>
+<h2>Сводка идей</h2>
+<table><tr><th>#</th><th>Идея</th><th>Что это</th><th>Наш продукт/стек</th><th>Где в парке</th><th>Статус</th></tr>
+<tr><td>1</td><td><b>Стационарный бинокль-AR</b></td><td>Фиксированный оптический визор с AR или графическим сюжетом внутри — <b>замена телефона</b> как AR-устройства. <b>3 устройства на набережной.</b></td><td>Кастомный визор + машинное зрение + AR-сцена (Gaussian splatting), геопривязка по точке</td><td>Набережная «Скрижаль времени», видовые точки на сопки/крепость</td><td>🆕 новое</td></tr>
+<tr><td>2</td><td><b>Купол + экран</b></td><td>Полнокупольная проекция (fulldome) или панорама-репродукция. <b>На входе предложить купольные проекции.</b></td><td>Fulldome-мэппинг (лазерные проекторы, edge blending), медиасервер, направленный звук</td><td>Входной павильон «Начало» (пролог)</td><td>🆕 предложить</td></tr>
+<tr><td>3</td><td><b>Могила — точка тишины</b></td><td>Финал маршрута у «Олеговой могилы»: зона тишины; на выходе звук снова появляется → возврат к исходной исторической точке.</td><td>Драматургия направленного звука (Dolby Atmos / audio-spotlight), зональное гашение</td><td>Сопки (финал) → возвратный путь</td><td>✅ подтверждено</td></tr>
+<tr><td>4</td><td><b>Стол артефактов</b></td><td>Прозрачный тач-экран, цифровая графика поверх предметов, переключение режимов инфографики (шаблон «Новой Голландии»).</td><td>UV-box тач-экран + ПО привязки графики (см. НГ ≈7.42М₽)</td><td>Павильон «Начало»</td><td>✅ подтверждено</td></tr>
+<tr><td>5</td><td><b>GenMirror (нейрозеркало)</b></td><td>Наша разработка (A.G.I.N. realtime): посетитель видит себя в облике эпохи.</td><td>GenMirror / A.G.I.N.</td><td>Павильон «Начало» / порталы</td><td>✅ наша разработка</td></tr>
+<tr><td>6</td><td><b>Посетитель — персонаж</b></td><td>Посетители становятся персонажами инсталляции (в стиле лубка/иконописи).</td><td>GenMirror + генеративная графика по силуэту + мэппинг</td><td>Павильон, порталы, купол</td><td>✅ подтверждено</td></tr>
+<tr><td>7</td><td><b>«Повесть временных лет» (фильм)</b></td><td>Анимация в стилистике референсов с <b>лист 22</b> презентации (лубочно-иконописные илл.). Хронометраж <b>≤ 5 мин</b>, крутится в павильоне. История вокруг Старой Ладоги и Вещего Олега.</td><td>Анимация/моушн (Григорий Шипов) + fulldome/экран + звук</td><td>Павильон «Начало» (купол)</td><td>✅ подтверждено → детальный аудит+сценарий: <a href="FILM_POVEST.md" target="_blank">FILM_POVEST.md</a></td></tr>
+<tr><td>8</td><td><b>AR-аватар-гид «Ворон / Старец-летописец»</b></td><td>Персональный проводник по маршруту: <b>ворон</b> (вестник Олега) или <b>старец-летописец</b> (рассказчик «Повести»). Ведёт, комментирует вехи, реагирует на зоны. Думают над выбором персонажа.</td><td>GenMirror/генеративка + WebAR/Gaussian splatting + направленный звук/озвучка</td><td>Сквозной (вся территория)</td><td>🆕 на обсуждении, развилка: ворон vs летописец</td></tr>
+</table>
+<h2>Деталь: «Повесть временных лет» (фильм)</h2>
+<ul>
+<li><b>Стиль:</b> по референсам <b>листа 22</b> клиентской презентации («Схема прочтения исторического контекста парка с иллюстрациями») — лубочно-иконописные рисунки, оживлённые.</li>
+<li><b>Хронометраж:</b> не более <b>5 минут</b> (петля в павильоне).</li>
+<li><b>Сюжет:</b> история вокруг Старой Ладоги и Вещего Олега (становление государственности, путь, поход на Константинополь, возврат, сопки).</li>
+<li><b>Формат показа:</b> купольная проекция / панорама на входе (см. идея №2).</li>
+<li><b>Связка:</b> служит «ключом» к парку — задаёт нарратив, который затем разворачивается по зонам через AR и «Скрижаль времени».</li>
+</ul>
+<h2>Деталь: финал «точка тишины» (идея №3)</h2>
+<p>Драматургия звука по маршруту: к сопкам звук плавно гаснет до тишины (направленный звук, зональное гашение) → у «Олеговой могилы» — полная тишина (уважение к памятнику) → на выходе/возврате звук возвращается, замыкая маршрут на исходную историческую точку. Это материализует тезис «медиа ведёт по дороге и умолкает перед памятником».</p>
+<h2>⚠️ Нюанс к «Столу артефактов» и AR</h2>
+<p>Музей крепости <b>не делится коллекцией артефактов</b> (из транскрипта). Значит «Стол артефактов» и AR-сцены работают на <b>высокоточных 3D-сканах / репликах / генеративных реконструкциях</b>, а не на оригиналах. Это усиливает обоснование нашей цифровой роли, но требует доступа к научным данным/прорисовкам (консультант).</p>
+<h2>Открытые вопросы к заказчику (трекинг)</h2>
+<ul>
+<li><b>Э1. Что уже утверждено по экспозициям?</b> (какие форматы зафиксированы Студией 44 / попечительским советом, где у нас свобода). — поднято командой 2026-06-02.</li>
+<li>Доступ к научным данным об артефактах (для 3D-реконструкций), раз музей не делится оригиналами?</li>
+</ul>
+<h2>Куда идёт</h2>
+<ul>
+<li>Идеи 1, 2, 7 — расширяют флагманы «Скрижаль времени» и «Павильон Начало» → доращиваются в концептах после возврата workflow.</li>
+<li>Идеи 3, 6 — драматургические уточнения существующих концептов.</li>
+<li>Идеи 4, 5 — уже в каталоге, подтверждены к включению.</li>
+</ul></div><script>(function(){var h=document.querySelector('.sitehdr');if(!h)return;function f(){h.classList.toggle('scrolled',window.scrollY>24);}addEventListener('scroll',f,{passive:true});f();})();</script></body></html>
