@@ -30,7 +30,7 @@ text-decoration:none;color:#fff;background:var(--graph);border:1px solid var(--g
 /* hero */
 .hero{position:relative;padding:0}
 .hero-img{display:block;width:100%;height:auto}
-.hero-wrap{position:relative;max-width:1400px;margin:0 auto}
+.hero-wrap{position:relative;max-width:100%;margin:0 auto}
 .hero-cap{max-width:var(--maxw);margin:0 auto;padding:34px 22px 10px}
 .hero-cap .over{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--ochre);font-weight:700;margin-bottom:12px}
 .hero-cap h1{font-size:clamp(30px,5vw,52px);margin:0 0 14px}
@@ -45,11 +45,11 @@ border:1px solid var(--line2);border-radius:999px;padding:5px 12px;background:va
 .shead p{color:var(--dim);margin:8px 0 0;max-width:66ch}
 /* slides */
 .deck{padding:8px 0 10px}
-.slide{max-width:var(--maxw);margin:26px auto;padding:0 22px}
-.slide img{display:block;width:100%;height:auto;border:1px solid var(--line2);border-radius:7px;
-box-shadow:0 8px 34px rgba(40,34,20,.09);background:#fff}
+.slide{max-width:100%;margin:18px 0;padding:0}
+.slide img{display:block;width:100%;height:auto;border:0;border-radius:0;
+box-shadow:0 6px 22px rgba(40,34,20,.07);background:#fff}
 .slide figcaption{display:flex;align-items:baseline;gap:6px;justify-content:flex-end;
-font-family:Georgia,serif;color:var(--mute);font-size:12px;margin-top:8px}
+font-family:Georgia,serif;color:var(--mute);font-size:12px;margin-top:8px;padding:0 22px}
 .slide .sn{color:var(--ink);font-weight:700;font-size:14px}
 /* digital block */
 .digi{background:var(--graph);color:var(--bone);margin-top:44px}
@@ -160,15 +160,17 @@ background:var(--graph);color:#fff;border:none;cursor:pointer;font-size:18px;opa
 <figure class="slide" id="s43"><img src="slides/s43.jpg" loading="lazy" decoding="async" alt="Слайд 43" width="1600" height="901"><figcaption><span class="sn">43</span><span class="st">/ 43</span></figcaption></figure>
 </div>
 
-<section class="digi" id="digital"><div class="in">
+<section class="digi" id="digital">
+  <div class="in">
   <button class="digi-btn" id="digiBtn" aria-expanded="false">
     <span class="l"><span class="k">ArchiDigital · интерактив и медиа</span>
       <span class="t serif">Посмотреть диджитал-медиа часть проекта</span>
       <span class="s">Медиа-фасады, проекционные и иммерсивные залы, фирменный стиль, контент и носители — цифровой слой концепции.</span></span>
     <span class="digi-chev">▾</span>
   </button>
+  </div>
   <div class="digi-body">
-    <p class="digi-note">Цифровой слой концепции ArchiDigital — 8 листов презентации: медиафасады, проекционный и иммерсивный залы, AR-слой, фирменный стиль и контент.</p>
+    <div class="in"><p class="digi-note">Цифровой слой концепции ArchiDigital — 8 листов презентации: медиафасады, проекционный и иммерсивный залы, AR-слой, фирменный стиль и контент.</p></div>
 <figure class="slide" id="s15"><img src="slides/s15.jpg" loading="lazy" decoding="async" alt="Слайд 15" width="1600" height="901"><figcaption><span class="sn">15</span><span class="st">/ 43</span></figcaption></figure>
 <figure class="slide" id="s26"><img src="slides/s26.jpg" loading="lazy" decoding="async" alt="Слайд 26" width="1600" height="901"><figcaption><span class="sn">26</span><span class="st">/ 43</span></figcaption></figure>
 <figure class="slide" id="s29"><img src="slides/s29.jpg" loading="lazy" decoding="async" alt="Слайд 29" width="1600" height="901"><figcaption><span class="sn">29</span><span class="st">/ 43</span></figcaption></figure>
@@ -178,7 +180,7 @@ background:var(--graph);color:#fff;border:none;cursor:pointer;font-size:18px;opa
 <figure class="slide" id="s35"><img src="slides/s35.jpg" loading="lazy" decoding="async" alt="Слайд 35" width="1600" height="901"><figcaption><span class="sn">35</span><span class="st">/ 43</span></figcaption></figure>
 <figure class="slide" id="s41"><img src="slides/s41.jpg" loading="lazy" decoding="async" alt="Слайд 41" width="1600" height="901"><figcaption><span class="sn">41</span><span class="st">/ 43</span></figcaption></figure>
   </div>
-</div></section>
+</section>
 
 <section class="dash"><div class="dash-card">
   <div class="l"><div class="k">Глубже</div>
