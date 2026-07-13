@@ -1,249 +1,145 @@
 <!doctype html><html lang="ru"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Парк «Олега Вещего» · Старая Ладога — концепция</title>
-<meta name="description" content="Археологический парк-музей «Олега Вещего», Старая Ладога. Концепция: Студия 44 · ArchiDigital · IRIS EXPERT.">
+<meta name="description" content="Археологический парк-музей «Олега Вещего», Старая Ладога. Концепция: Студия 44 · ArchiDigital · IRIS Expert.">
 <style>
-:root{--bg:#ffffff;--bg2:#f4f1ea;--card:#ffffff;--ink:#1b1a17;--dim:#6b6556;--mute:#9b937f;
---line:#ddd5c3;--line2:#cfc6b0;--ochre:#a9762a;--ochre2:#c28e3c;--graph:#1d1c1a;--bone:#f4f0e6;--maxw:1180px;}
+:root{--bg:#ffffff;--ink:#1b1a17;--dim:#6b6556;--mute:#9b937f;--line:#e4ddcd;--line2:#d3cab4;
+--ochre:#a9762a;--ochre2:#c28e3c;--graph:#1b1a17;--bone:#f4f0e6;--maxw:1180px;}
 *{box-sizing:border-box}html{scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--ink);
 font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Inter",Roboto,sans-serif;
-font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
-.serif{font-family:Georgia,"PT Serif","Times New Roman",serif}
-h1,h2,h3{font-family:Georgia,"PT Serif","Times New Roman",serif;font-weight:700;letter-spacing:.01em;line-height:1.12}
+font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased}
+h1,h2{font-family:Georgia,"PT Serif","Times New Roman",serif;font-weight:700;letter-spacing:.01em}
 a{color:inherit}
-.wrap{max-width:var(--maxw);margin:0 auto;padding:0 22px}
-/* progress */
-#prog{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--ochre),var(--ochre2));z-index:60;transition:width .1s}
+#prog{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--ochre),var(--ochre2));z-index:80;transition:width .1s}
 /* header */
-header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.9);backdrop-filter:blur(10px);
+header{position:sticky;top:0;z-index:60;background:rgba(255,255,255,.92);backdrop-filter:blur(10px);
 border-bottom:1px solid var(--line);transition:transform .3s ease}
 header.hide{transform:translateY(-100%)}
 .hd{display:flex;align-items:center;gap:16px;justify-content:space-between;padding:12px 22px;max-width:1400px;margin:0 auto}
 .brandline{display:flex;flex-direction:column;gap:2px;min-width:0}
-.kick{font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--mute);font-weight:600}
-.brandttl{font-size:15px;font-weight:700}
-.hd-cta{display:inline-flex;align-items:center;gap:8px;white-space:nowrap;font-size:13px;font-weight:600;
-text-decoration:none;color:#fff;background:var(--graph);border:1px solid var(--graph);border-radius:999px;padding:9px 16px;transition:.15s}
-.hd-cta:hover{background:var(--ochre);border-color:var(--ochre)}
-.hd-cta .ar{font-size:15px}
+.kicktop{font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--mute);font-weight:600}
+.brandttl{font-size:15px;font-weight:700;font-family:Georgia,serif}
+.hd-dash{font-size:13px;font-weight:600;text-decoration:none;color:var(--ochre);white-space:nowrap;border-bottom:1px solid var(--line2);padding-bottom:2px}
+.hd-dash:hover{color:var(--ochre2);border-color:var(--ochre)}
+/* toc */
+nav.toc{position:sticky;top:0;z-index:50;background:rgba(27,26,23,.97);backdrop-filter:blur(8px)}
+nav.toc .in{max-width:1400px;margin:0 auto;display:flex;gap:2px;overflow-x:auto;padding:0 14px;scrollbar-width:thin}
+nav.toc a{flex:0 0 auto;color:#c9c2b3;text-decoration:none;font-size:12.5px;font-weight:600;
+padding:11px 12px;white-space:nowrap;border-bottom:2px solid transparent}
+nav.toc a:hover{color:#fff}
+nav.toc a.nav-dash{color:var(--ochre2);margin-left:auto}
 /* hero */
-.hero{position:relative;padding:0}
 .hero-img{display:block;width:100%;height:auto}
-.hero-wrap{position:relative;max-width:100%;margin:0 auto}
-.hero-cap{max-width:var(--maxw);margin:0 auto;padding:34px 22px 10px}
-.hero-cap .over{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--ochre);font-weight:700;margin-bottom:12px}
-.hero-cap h1{font-size:clamp(30px,5vw,52px);margin:0 0 14px}
-.hero-cap .lead{font-size:clamp(16px,2vw,19px);color:var(--dim);max-width:70ch;margin:0}
-.partners{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0}
-.partners span{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--dim);
-border:1px solid var(--line2);border-radius:999px;padding:5px 12px;background:var(--card)}
-/* section head */
-.shead{max-width:var(--maxw);margin:0 auto;padding:40px 22px 6px}
-.shead .lbl{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--ochre);font-weight:700}
-.shead h2{font-size:clamp(22px,3vw,30px);margin:8px 0 0}
-.shead p{color:var(--dim);margin:8px 0 0;max-width:66ch}
-/* slides */
-.deck{padding:8px 0 10px}
-.slide{max-width:100%;margin:18px 0;padding:0}
-.slide img{display:block;width:100%;height:auto;border:0;border-radius:0;
-box-shadow:0 6px 22px rgba(40,34,20,.07);background:#fff}
+/* section */
+.sect{padding:8px 0 6px}
+.shead{max-width:var(--maxw);margin:0 auto;padding:40px 22px 8px}
+.shead .kick{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--ochre);font-weight:700}
+.shead h2{font-size:clamp(23px,3.2vw,32px);margin:8px 0 0}
+.deck{padding:2px 0 8px}
+.slide{max-width:100%;margin:16px 0;padding:0}
+.slide img{display:block;width:100%;height:auto;border:0;box-shadow:0 6px 22px rgba(40,34,20,.07);background:#fff;cursor:zoom-in}
 .slide figcaption{display:flex;align-items:baseline;gap:6px;justify-content:flex-end;
-font-family:Georgia,serif;color:var(--mute);font-size:12px;margin-top:8px;padding:0 22px}
+font-family:Georgia,serif;color:var(--mute);font-size:12px;margin-top:6px;padding:0 22px}
 .slide .sn{color:var(--ink);font-weight:700;font-size:14px}
-/* digital block */
-.digi{background:var(--graph);color:var(--bone);margin-top:44px}
-.digi .in{max-width:1400px;margin:0 auto;padding:0 22px}
-.digi-btn{width:100%;display:flex;align-items:center;justify-content:space-between;gap:18px;
-background:none;border:none;color:var(--bone);cursor:pointer;text-align:left;padding:34px 4px}
-.digi-btn .l{display:flex;flex-direction:column;gap:6px}
-.digi-btn .l .k{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--ochre2);font-weight:700}
-.digi-btn .l .t{font-family:Georgia,serif;font-size:clamp(20px,2.6vw,27px);font-weight:700}
-.digi-btn .l .s{color:#b9b1a0;font-size:14px;max-width:60ch}
-.digi-chev{flex:0 0 auto;width:46px;height:46px;border:1px solid #4a463d;border-radius:50%;
-display:flex;align-items:center;justify-content:center;font-size:20px;transition:.25s;color:var(--bone)}
-.digi.open .digi-chev{transform:rotate(180deg);background:var(--ochre);border-color:var(--ochre);color:#fff}
-.digi-body{display:none;padding:0 0 40px}
-.digi.open .digi-body{display:block}
-.digi .slide{margin:20px auto}
-.digi .slide img{border-color:#3a362e;box-shadow:0 10px 40px rgba(0,0,0,.4)}
-.digi .slide figcaption{color:#8f887a}.digi .slide .sn{color:var(--bone)}
-.digi-note{color:#8f887a;font-size:12.5px;padding:2px 4px 0;max-width:70ch}
-.mediadoc{max-width:1180px;margin:0 auto;padding:8px 22px 10px}
-.mediadoc .mlead{color:#d8d1c0;font-size:clamp(15px,1.9vw,18px);max-width:80ch;margin:4px 0 8px}
-.mediadoc h3{color:var(--bone);font-family:Georgia,serif;font-size:clamp(18px,2.2vw,23px);margin:26px 0 8px}
-.mediadoc p{color:#c3bbaa;max-width:80ch;margin:6px 0;font-size:15px}
-.mediadoc .mgrid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:12px 0}
-.mediadoc .mcard{background:#242119;border:1px solid #3a362e;border-left:3px solid var(--ochre);border-radius:10px;padding:15px 18px}
-.mediadoc .mcard b{color:var(--bone);display:block;margin-bottom:5px;font-size:15.5px}
-.mediadoc .mcard span{color:#b0a893;font-size:13.5px;line-height:1.5}
-.mediadoc .mzones{list-style:none;padding:0;margin:10px 0;display:grid;gap:9px}
-.mediadoc .mzones li{padding-left:16px;position:relative;color:#c3bbaa;font-size:14.5px;max-width:82ch;line-height:1.5}
-.mediadoc .mzones li::before{content:'';position:absolute;left:0;top:9px;width:6px;height:6px;border-radius:50%;background:var(--ochre2)}
-.mediadoc .mzones b{color:var(--bone)}
-.mediadoc .mlink{margin-top:22px;font-size:15px}
-.mediadoc .mlink a{color:var(--ochre2);font-weight:700;text-decoration:none;border-bottom:1px solid #4a463d}
-.mediadoc .mlink a:hover{color:#fff;border-color:var(--ochre)}
-.mediadoc .mthumbs{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:6px 0 4px}
-.mediadoc .mthumbs img{width:100%;border-radius:6px;border:1px solid #3a362e;display:block}
-.mediadoc .mthumbs-cap{color:#8f887a;font-size:12px;margin:20px 0 4px}
-@media(max-width:640px){.mediadoc .mgrid{grid-template-columns:1fr}.mediadoc .mthumbs{grid-template-columns:repeat(2,1fr)}}
-/* dashboard CTA */
-.dash{padding:56px 22px}
-.dash-card{max-width:var(--maxw);margin:0 auto;background:var(--card);border:1px solid var(--line2);
-border-radius:14px;padding:34px;display:flex;flex-wrap:wrap;align-items:center;gap:22px;justify-content:space-between;
-box-shadow:0 8px 34px rgba(40,34,20,.06)}
+/* media section — тёмный, заметный */
+.sect.media{background:var(--graph);color:var(--bone);margin:34px 0;padding:10px 0 26px;
+border-top:3px solid var(--ochre);border-bottom:3px solid var(--ochre)}
+.sect.media .shead .kick{color:var(--ochre2)}
+.sect.media .shead h2{color:var(--bone)}
+.sect.media .star{color:var(--ochre2)}
+.sect.media .slide img{box-shadow:0 10px 40px rgba(0,0,0,.45)}
+.sect.media .slide figcaption{color:#8f887a}.sect.media .slide .sn{color:var(--bone)}
+/* dashboard cta */
+.dash{padding:52px 22px 20px}
+.dash-card{max-width:var(--maxw);margin:0 auto;border:1px solid var(--line2);border-radius:14px;
+padding:30px 32px;display:flex;flex-wrap:wrap;align-items:center;gap:18px;justify-content:space-between}
 .dash-card .l{min-width:260px;flex:1}
 .dash-card .k{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--ochre);font-weight:700}
-.dash-card h3{font-size:clamp(21px,2.6vw,27px);margin:8px 0 6px}
-.dash-card p{color:var(--dim);margin:0;max-width:56ch}
-.dash-actions{display:flex;flex-direction:column;gap:10px}
-.btn{display:inline-flex;align-items:center;gap:10px;justify-content:center;text-decoration:none;font-weight:600;font-size:14px;
-border-radius:999px;padding:13px 22px;transition:.15s;white-space:nowrap}
-.btn-p{color:#fff;background:var(--ochre);border:1px solid var(--ochre)}.btn-p:hover{background:var(--ochre2)}
-.btn-s{color:var(--ink);background:none;border:1px solid var(--line2)}.btn-s:hover{border-color:var(--ink)}
-.dashlink{display:inline-flex;align-items:center;gap:6px;color:var(--ochre);font-weight:600;font-size:14px;
-text-decoration:none;border-bottom:1px solid var(--line2);padding-bottom:2px;transition:.15s;white-space:nowrap}
+.dash-card h3{font-family:Georgia,serif;font-size:clamp(20px,2.4vw,26px);margin:8px 0 6px}
+.dash-card p{color:var(--dim);margin:0;max-width:60ch}
+.dashlink{display:inline-flex;align-items:center;gap:6px;color:var(--ochre);font-weight:700;font-size:15px;
+text-decoration:none;border-bottom:1px solid var(--line2);padding-bottom:2px;white-space:nowrap}
 .dashlink:hover{color:var(--ochre2);border-color:var(--ochre)}
 /* footer */
-footer{border-top:1px solid var(--line);padding:34px 22px 46px;color:var(--dim);font-size:13px}
+footer{border-top:1px solid var(--line);padding:30px 22px 46px;color:var(--dim);font-size:13px}
 .foot{max-width:var(--maxw);margin:0 auto;display:flex;flex-wrap:wrap;gap:14px;justify-content:space-between}
 .foot b{color:var(--ink)}
+/* lightbox */
+#lb{position:fixed;inset:0;background:rgba(15,13,9,.94);display:none;align-items:center;justify-content:center;z-index:99;cursor:zoom-out;padding:18px}
+#lb img{max-width:98%;max-height:96%;box-shadow:0 12px 60px rgba(0,0,0,.6)}
 /* to-top */
 #top{position:fixed;right:18px;bottom:18px;z-index:40;width:44px;height:44px;border-radius:50%;
 background:var(--graph);color:#fff;border:none;cursor:pointer;font-size:18px;opacity:0;pointer-events:none;transition:.2s;box-shadow:0 4px 16px rgba(0,0,0,.25)}
 #top.on{opacity:1;pointer-events:auto}
-@media(max-width:640px){.brandttl{font-size:13px}.hd-cta{padding:8px 12px;font-size:12px}.hd-cta .lbl-full{display:none}
-.dash-card{padding:22px}.digi-btn{padding:24px 2px}}
+@media(max-width:640px){.brandttl{font-size:13px}.shead{padding-top:30px}}
 </style></head>
 <body>
 <div id="prog"></div>
 <header><div class="hd">
   <div class="brandline">
-    <span class="kick">ArchiDigital × Студия 44 × IRIS Expert</span>
-    <span class="brandttl serif">Парк «Олега Вещего» · Старая Ладога</span>
+    <span class="kicktop">ArchiDigital × Студия 44 × IRIS Expert</span>
+    <span class="brandttl">Парк «Олега Вещего» · Старая Ладога</span>
   </div>
-  <a class="hd-cta" href="https://archidigital.gitverse.site/dashboard.html" target="_blank" rel="noopener">
-    <span class="lbl-full">Дашборд · исследования</span><span class="ar">→</span></a>
+  <a class="hd-dash" href="https://archidigital.gitverse.site/dashboard.html" target="_blank" rel="noopener">Дашборд · исследования ↗</a>
 </div></header>
 
-<section class="hero"><div class="hero-wrap">
-  <img class="hero-img" src="slides/s01.jpg" alt="Парк Олега Вещего — обложка" width="1600" height="901">
-</div>
-<div class="hero-cap">
-  <div class="over">Концепция · археологический парк-музей</div>
-  <h1>Парк «Олега&nbsp;Вещего»</h1>
-  <p class="lead">Старая Ладога, Волховский район, Ленинградская область. Путешествие во времени вдоль Волхова: визит-центр «Начало», семь ландшафтных зон, променад «Скрижаль времени» и сопки — с медиа- и AR-слоем как деликатным дополнением наследия.</p>
-  <div class="partners"><span>Студия 44 — архитектура</span><span>ArchiDigital — медиа&nbsp;/&nbsp;ПО</span><span>IRIS Expert — гостеприимство</span></div>
-</div></section>
+<nav class="toc"><div class="in"><a href="#about">О проекте</a><a href="#place">Место</a><a href="#context">Контекст и территория</a><a href="#concept">Концепция, маршрут, генплан</a><a href="#zones">Зоны парка</a><a href="#pavilion">Павильон «Начало» и ресторан</a><a href="#media">Медиачасть проекта</a><a href="#audience">Аудитория и этапность</a><a href="#team">Команда</a><a class="nav-dash" href="https://archidigital.gitverse.site/dashboard.html" target="_blank" rel="noopener">Дашборд ↗</a></div></nav>
 
-<div class="shead"><div class="lbl">Презентация концепции</div>
-  <h2 class="serif">Концепция парка — 1:1</h2>
-  <p>Полная подача концепции по листам. Диджитал-медиа часть вынесена ниже отдельным разворачивающимся блоком.</p>
-</div>
-
-<div class="deck">
-<figure class="slide" id="s2"><img src="slides/s02.jpg" loading="lazy" decoding="async" alt="Слайд 2" width="1600" height="901"><figcaption><span class="sn">02</span><span class="st">/ 43</span></figcaption></figure>
-<figure class="slide" id="s3"><img src="slides/s03.jpg" loading="lazy" decoding="async" alt="Слайд 3" width="1600" height="901"><figcaption><span class="sn">03</span><span class="st">/ 43</span></figcaption></figure>
-<figure class="slide" id="s4"><img src="slides/s04.jpg" loading="lazy" decoding="async" alt="Слайд 4" width="1600" height="901"><figcaption><span class="sn">04</span><span class="st">/ 43</span></figcaption></figure>
-<figure class="slide" id="s5"><img src="slides/s05.jpg" loading="lazy" decoding="async" alt="Слайд 5" width="1600" height="901"><figcaption><span class="sn">05</span><span class="st">/ 43</span></figcaption></figure>
-<figure class="slide" id="s6"><img src="slides/s06.jpg" loading="lazy" decoding="async" alt="Слайд 6" width="1600" height="901"><figcaption><span class="sn">06</span><span class="st">/ 43</span></figcaption></figure>
-<figure class="slide" id="s7"><img src="slides/s07.jpg" loading="lazy" decoding="async" alt="Слайд 7" width="1600" height="901"><figcaption><span class="sn">07</span><span class="st">/ 43</span></figcaption></figure>
-<figure class="slide" id="s8"><img src="slides/s08.jpg" loading="lazy" decoding="async" alt="Слайд 8" width="1600" height="901"><figcaption><span class="sn">08</span><span class="st">/ 43</span></figcaption></figure>
-<figure class="slide" id="s9"><img src="slides/s09.jpg" loading="lazy" decoding="async" alt="Слайд 9" width="1600" height="901"><figcaption><span class="sn">09</span><span class="st">/ 43</span></figcaption></figure>
-<figure class="slide" id="s10"><img src="slides/s10.jpg" loading="lazy" decoding="async" alt="Слайд 10" width="1600" height="901"><figcaption><span class="sn">10</span><span class="st">/ 43</span></figcaption></figure>
-<figure class="slide" id="s11"><img src="slides/s11.jpg" loading="lazy" decoding="async" alt="Слайд 11" width="1600" height="901"><figcaption><span class="sn">11</span><span class="st">/ 43</span></figcaption></figure>
-<figure class="slide" id="s12"><img src="slides/s12.jpg" loading="lazy" decoding="async" alt="Слайд 12" width="1600" height="901"><figcaption><span class="sn">12</span><span class="st">/ 43</span></figcaption></figure>
-<figure class="slide" id="s13"><img src="slides/s13.jpg" loading="lazy" decoding="async" alt="Слайд 13" width="1600" height="901"><figcaption><span class="sn">13</span><span class="st">/ 43</span></figcaption></figure>
-<figure class="slide" id="s14"><img src="slides/s14.jpg" loading="lazy" decoding="async" alt="Слайд 14" width="1600" height="901"><figcaption><span class="sn">14</span><span class="st">/ 43</span></figcaption></figure>
-<figure class="slide" id="s16"><img src="slides/s16.jpg" loading="lazy" decoding="async" alt="Слайд 16" width="1600" height="901"><figcaption><span class="sn">16</span><span class="st">/ 43</span></figcaption></figure>
-<figure class="slide" id="s17"><img src="slides/s17.jpg" loading="lazy" decoding="async" alt="Слайд 17" width="1600" height="901"><figcaption><span class="sn">17</span><span class="st">/ 43</span></figcaption></figure>
-<figure class="slide" id="s18"><img src="slides/s18.jpg" loading="lazy" decoding="async" alt="Слайд 18" width="1600" height="901"><figcaption><span class="sn">18</span><span class="st">/ 43</span></figcaption></figure>
-<figure class="slide" id="s19"><img src="slides/s19.jpg" loading="lazy" decoding="async" alt="Слайд 19" width="1600" height="901"><figcaption><span class="sn">19</span><span class="st">/ 43</span></figcaption></figure>
-<figure class="slide" id="s20"><img src="slides/s20.jpg" loading="lazy" decoding="async" alt="Слайд 20" width="1600" height="901"><figcaption><span class="sn">20</span><span class="st">/ 43</span></figcaption></figure>
-<figure class="slide" id="s21"><img src="slides/s21.jpg" loading="lazy" decoding="async" alt="Слайд 21" width="1600" height="901"><figcaption><span class="sn">21</span><span class="st">/ 43</span></figcaption></figure>
-<figure class="slide" id="s22"><img src="slides/s22.jpg" loading="lazy" decoding="async" alt="Слайд 22" width="1600" height="901"><figcaption><span class="sn">22</span><span class="st">/ 43</span></figcaption></figure>
-<figure class="slide" id="s23"><img src="slides/s23.jpg" loading="lazy" decoding="async" alt="Слайд 23" width="1600" height="901"><figcaption><span class="sn">23</span><span class="st">/ 43</span></figcaption></figure>
-<figure class="slide" id="s24"><img src="slides/s24.jpg" loading="lazy" decoding="async" alt="Слайд 24" width="1600" height="901"><figcaption><span class="sn">24</span><span class="st">/ 43</span></figcaption></figure>
-<figure class="slide" id="s25"><img src="slides/s25.jpg" loading="lazy" decoding="async" alt="Слайд 25" width="1600" height="901"><figcaption><span class="sn">25</span><span class="st">/ 43</span></figcaption></figure>
-<figure class="slide" id="s27"><img src="slides/s27.jpg" loading="lazy" decoding="async" alt="Слайд 27" width="1600" height="901"><figcaption><span class="sn">27</span><span class="st">/ 43</span></figcaption></figure>
-<figure class="slide" id="s28"><img src="slides/s28.jpg" loading="lazy" decoding="async" alt="Слайд 28" width="1600" height="901"><figcaption><span class="sn">28</span><span class="st">/ 43</span></figcaption></figure>
-<figure class="slide" id="s30"><img src="slides/s30.jpg" loading="lazy" decoding="async" alt="Слайд 30" width="1600" height="901"><figcaption><span class="sn">30</span><span class="st">/ 43</span></figcaption></figure>
-<figure class="slide" id="s31"><img src="slides/s31.jpg" loading="lazy" decoding="async" alt="Слайд 31" width="1600" height="901"><figcaption><span class="sn">31</span><span class="st">/ 43</span></figcaption></figure>
-<figure class="slide" id="s36"><img src="slides/s36.jpg" loading="lazy" decoding="async" alt="Слайд 36" width="1600" height="901"><figcaption><span class="sn">36</span><span class="st">/ 43</span></figcaption></figure>
-<figure class="slide" id="s37"><img src="slides/s37.jpg" loading="lazy" decoding="async" alt="Слайд 37" width="1600" height="901"><figcaption><span class="sn">37</span><span class="st">/ 43</span></figcaption></figure>
-<figure class="slide" id="s38"><img src="slides/s38.jpg" loading="lazy" decoding="async" alt="Слайд 38" width="1600" height="901"><figcaption><span class="sn">38</span><span class="st">/ 43</span></figcaption></figure>
-<figure class="slide" id="s39"><img src="slides/s39.jpg" loading="lazy" decoding="async" alt="Слайд 39" width="1600" height="901"><figcaption><span class="sn">39</span><span class="st">/ 43</span></figcaption></figure>
-<figure class="slide" id="s40"><img src="slides/s40.jpg" loading="lazy" decoding="async" alt="Слайд 40" width="1600" height="901"><figcaption><span class="sn">40</span><span class="st">/ 43</span></figcaption></figure>
-<figure class="slide" id="s42"><img src="slides/s42.jpg" loading="lazy" decoding="async" alt="Слайд 42" width="1600" height="901"><figcaption><span class="sn">42</span><span class="st">/ 43</span></figcaption></figure>
-<figure class="slide" id="s43"><img src="slides/s43.jpg" loading="lazy" decoding="async" alt="Слайд 43" width="1600" height="901"><figcaption><span class="sn">43</span><span class="st">/ 43</span></figcaption></figure>
-</div>
-
-<section class="digi" id="digital">
-  <div class="in">
-  <button class="digi-btn" id="digiBtn" aria-expanded="false">
-    <span class="l"><span class="k">ArchiDigital · интерактив и медиа</span>
-      <span class="t serif">Посмотреть диджитал-медиа часть проекта</span>
-      <span class="s">Медиа-фасады, проекционные и иммерсивные залы, фирменный стиль, контент и носители — цифровой слой концепции.</span></span>
-    <span class="digi-chev">▾</span>
-  </button>
-  </div>
-  <div class="digi-body">
-<div class="in mediadoc">
-<p class="mlead">Цифровой слой — не экраны поверх парка, а способ услышать место. Правило одно: медиа усиливает ландшафт и умолкает перед памятником. Мы ничего не строим в грунте — свет, звук, проекция и AR ложатся поверх земли Студии 44, всё съёмное и обратимое. Дорога говорит, сопки молчат.</p>
-
-<h3>Ядро — «Скрижаль времени»</h3>
-<p>Весь парк собран в одну линию вдоль Волхова — живую световую летопись. Идёшь вдоль воды: сверху бежит год Вещего Олега, снизу — что в этот год творилось в остальном мире. Каждый поворот к зоне парка попадает в реальную дату — место становится годом. Маршрут не заканчивается зрелищем: он разрешается тишиной у сопок.</p>
-
-<h3>Четыре флагмана</h3>
-<div class="mgrid">
-<div class="mcard"><b>Скрижаль времени</b><span>Набережная, которая показывает время: световая лента годов Олега и событий мира IX века. Работает круглосуточно, только свет и звук — без единой сваи в грунт.</span></div>
-<div class="mcard"><b>Павильон «Начало» — Порог времени</b><span>Полуподземный вход в Ладогу IX века. Нейрозеркало переносит тебя в лубочное прошлое ладожанина; тактильные «слои земли» под рукой звучат и пахнут эпохой. На выходе — «ключ» к маршруту.</span></div>
-<div class="mcard"><b>AR по зонам</b><span>Сквозной AR прямо в браузере, без приложения: наводишь камеру на артефакт-метку — и пустой рельеф прорастает бытом IX века. Для тех, кто без телефона, — стационарные бинокли-AR.</span></div>
-<div class="mcard"><b>Береговая линия</b><span>Скрижаль с воды: тёплая световая строка вдоль уреза Волхова перекликается с подсветкой крепости на том берегу. Визитная карточка парка с реки.</span></div>
-</div>
-
-<h3>Медиа по зонам маршрута</h3>
-<ul class="mzones">
-<li><b>Вход с дороги</b> — «Порог времени»: из тумана раскрывается светящийся проём с рябью Волхова и силуэтами IX века; днём исчезает без следа.</li>
-<li><b>Вход с реки, пирс</b> — «Кильватер времени»: след ладьи Олега разворачивается прямо по чёрной воде — река как первая страница скрижали.</li>
-<li><b>Лес (капище)</b> — «Скрижаль тумана»: над водой встаёт стена тумана, сквозь неё на миг проступает Волхов времён Олега и тает в реку.</li>
-<li><b>Сад (поход на Царьград)</b> — «Паруса на колёсах»: идёшь сквозь полупрозрачные паруса, по ним плывут ладьи Олега, поставленные на колёса, — к Царьграду посуху.</li>
-<li><b>Поле</b> — «Ветер-партитура»: ветер в колосьях становится хоровым распевом и волной тёплого света вдоль тропы.</li>
-<li><b>Лабиринт</b> — «Тропа-вавилон»: каждый шаг рождает свет под ногой и шёпот; путь Олега как путь к центру скрижали и обратно.</li>
-<li><b>Болото (истуканы)</b> — «Сонм»: полупрозрачные световые истуканы стоят в тумане и медленно поворачивают лики вслед идущему.</li>
-<li><b>Селение / Городище</b> — пол-хронолента: шаг зажигает год, под ногами проступают очаги, плетни и тени жителей, рождается звук ремесла.</li>
-<li><b>Выгон</b> — «Тёплый бок»: положишь ладонь на тёплый бок — животное задышит и заговорит только для тебя.</li>
-<li><b>Променад «Скрижаль»</b> — хронолента Волхова: идёшь по реке времени, каждый шаг зажигает год; звук слышен только над тропой.</li>
-<li><b>Ресторан</b> — «Скатерть-хронолента»: стол оживает как страница скрижали — вокруг блюд текут орнаменты и сцены пира IX века.</li>
-<li><b>Сопки, «Олегова могила»</b> — тишина: финал не зрелище, а тишина; свет уводит взгляд к сопкам, звук гаснет до шёпота реки.</li>
-</ul>
-
-<h3>AR-слой</h3>
-<p>AR открывается по QR прямо в браузере, без установки. Наводишь камеру на фирменный артефакт-метку — и пустой рельеф прорастает бытом IX века: городище из фундаментов, капище в лесу, истуканы в болоте, дружина Олега на поле. Ничего не привязано к грунту — сцены живут в телефоне. Для тех, кто без смартфона, на видовых точках стоят стационарные бинокли-AR: тот же вид в IX век через оптический визор.</p>
-
-<h3>Фильм и проводник</h3>
-<p>В павильоне «Начало» — короткий фильм «Повесть временных лет» (≤5 мин): оживший лубок ведёт от основания Ладоги 862 к походам и смерти Вещего Олега 912. Фильм задаёт хронологию, которую зоны потом достраивают. Через весь маршрут ведёт один проводник — Ворон-летописец: генеративный аудиогид, который подхватывает твой темп и складывает историю под твой реальный путь.</p>
-
-<h3>Как это делается</h3>
-<p>Инструменты — свет, проекция, направленный звук, сенсорика и точечный AR. Свет тёплый, не бьёт в небо и безопасен для птиц; звук адресный, слышен только над тропой. Всё временное и обратимое: ни одной сваи в культурный слой, демонтаж без следа. Медиа и ПО ложатся поверх архитектуры Студии 44 — это наша зона ответственности.</p>
-
-<p class="mlink"><a href="https://archidigital.gitverse.site/dashboard.html">Полный дашборд-исследование →</a> — каталог всех инсталляций по зонам, флагманы, AR-слой, бюджеты и референсы.</p>
-
-<p class="mthumbs-cap">Те же темы — в листах презентации:</p>
-<div class="mthumbs"><img src='slides/s15.jpg' loading='lazy' alt='Лист 15'><img src='slides/s26.jpg' loading='lazy' alt='Лист 26'><img src='slides/s29.jpg' loading='lazy' alt='Лист 29'><img src='slides/s32.jpg' loading='lazy' alt='Лист 32'><img src='slides/s33.jpg' loading='lazy' alt='Лист 33'><img src='slides/s34.jpg' loading='lazy' alt='Лист 34'><img src='slides/s35.jpg' loading='lazy' alt='Лист 35'><img src='slides/s41.jpg' loading='lazy' alt='Лист 41'></div>
-</div>
-  </div>
+<section class="hero" id="top-anchor">
+  <img class="hero-img" src="slides/s01.jpg" alt="Парк Олега Вещего — обложка" width="1600" height="901" onclick="LB(this.src)">
 </section>
+
+<section class="sect" id="about"><div class="shead"><div class="kick">Раздел 1</div><h2>О проекте</h2></div><div class="deck"><figure class="slide" id="s2"><img src="slides/s02.jpg" loading="lazy" decoding="async" alt="Лист 2" width="1600" height="901" onclick="LB(this.src)"><figcaption><span class="sn">02</span><span class="st">/ 43</span></figcaption></figure></div></section>
+<section class="sect" id="place"><div class="shead"><div class="kick">Раздел 1</div><h2>Место — Старая Ладога</h2></div><div class="deck"><figure class="slide" id="s3"><img src="slides/s03.jpg" loading="lazy" decoding="async" alt="Лист 3" width="1600" height="901" onclick="LB(this.src)"><figcaption><span class="sn">03</span><span class="st">/ 43</span></figcaption></figure>
+<figure class="slide" id="s9"><img src="slides/s09.jpg" loading="lazy" decoding="async" alt="Лист 9" width="1600" height="901" onclick="LB(this.src)"><figcaption><span class="sn">09</span><span class="st">/ 43</span></figcaption></figure>
+<figure class="slide" id="s10"><img src="slides/s10.jpg" loading="lazy" decoding="async" alt="Лист 10" width="1600" height="901" onclick="LB(this.src)"><figcaption><span class="sn">10</span><span class="st">/ 43</span></figcaption></figure>
+<figure class="slide" id="s11"><img src="slides/s11.jpg" loading="lazy" decoding="async" alt="Лист 11" width="1600" height="901" onclick="LB(this.src)"><figcaption><span class="sn">11</span><span class="st">/ 43</span></figcaption></figure>
+<figure class="slide" id="s13"><img src="slides/s13.jpg" loading="lazy" decoding="async" alt="Лист 13" width="1600" height="901" onclick="LB(this.src)"><figcaption><span class="sn">13</span><span class="st">/ 43</span></figcaption></figure></div></section>
+<section class="sect" id="context"><div class="shead"><div class="kick">Раздел 1</div><h2>Контекст и территория</h2></div><div class="deck"><figure class="slide" id="s4"><img src="slides/s04.jpg" loading="lazy" decoding="async" alt="Лист 4" width="1600" height="901" onclick="LB(this.src)"><figcaption><span class="sn">04</span><span class="st">/ 43</span></figcaption></figure>
+<figure class="slide" id="s5"><img src="slides/s05.jpg" loading="lazy" decoding="async" alt="Лист 5" width="1600" height="901" onclick="LB(this.src)"><figcaption><span class="sn">05</span><span class="st">/ 43</span></figcaption></figure>
+<figure class="slide" id="s6"><img src="slides/s06.jpg" loading="lazy" decoding="async" alt="Лист 6" width="1600" height="901" onclick="LB(this.src)"><figcaption><span class="sn">06</span><span class="st">/ 43</span></figcaption></figure>
+<figure class="slide" id="s7"><img src="slides/s07.jpg" loading="lazy" decoding="async" alt="Лист 7" width="1600" height="901" onclick="LB(this.src)"><figcaption><span class="sn">07</span><span class="st">/ 43</span></figcaption></figure>
+<figure class="slide" id="s8"><img src="slides/s08.jpg" loading="lazy" decoding="async" alt="Лист 8" width="1600" height="901" onclick="LB(this.src)"><figcaption><span class="sn">08</span><span class="st">/ 43</span></figcaption></figure></div></section>
+<section class="sect" id="concept"><div class="shead"><div class="kick">Раздел 2</div><h2>Концепция, маршрут, генплан</h2></div><div class="deck"><figure class="slide" id="s16"><img src="slides/s16.jpg" loading="lazy" decoding="async" alt="Лист 16" width="1600" height="901" onclick="LB(this.src)"><figcaption><span class="sn">16</span><span class="st">/ 43</span></figcaption></figure>
+<figure class="slide" id="s17"><img src="slides/s17.jpg" loading="lazy" decoding="async" alt="Лист 17" width="1600" height="901" onclick="LB(this.src)"><figcaption><span class="sn">17</span><span class="st">/ 43</span></figcaption></figure>
+<figure class="slide" id="s25"><img src="slides/s25.jpg" loading="lazy" decoding="async" alt="Лист 25" width="1600" height="901" onclick="LB(this.src)"><figcaption><span class="sn">25</span><span class="st">/ 43</span></figcaption></figure>
+<figure class="slide" id="s27"><img src="slides/s27.jpg" loading="lazy" decoding="async" alt="Лист 27" width="1600" height="901" onclick="LB(this.src)"><figcaption><span class="sn">27</span><span class="st">/ 43</span></figcaption></figure>
+<figure class="slide" id="s36"><img src="slides/s36.jpg" loading="lazy" decoding="async" alt="Лист 36" width="1600" height="901" onclick="LB(this.src)"><figcaption><span class="sn">36</span><span class="st">/ 43</span></figcaption></figure>
+<figure class="slide" id="s38"><img src="slides/s38.jpg" loading="lazy" decoding="async" alt="Лист 38" width="1600" height="901" onclick="LB(this.src)"><figcaption><span class="sn">38</span><span class="st">/ 43</span></figcaption></figure>
+<figure class="slide" id="s39"><img src="slides/s39.jpg" loading="lazy" decoding="async" alt="Лист 39" width="1600" height="901" onclick="LB(this.src)"><figcaption><span class="sn">39</span><span class="st">/ 43</span></figcaption></figure>
+<figure class="slide" id="s12"><img src="slides/s12.jpg" loading="lazy" decoding="async" alt="Лист 12" width="1600" height="901" onclick="LB(this.src)"><figcaption><span class="sn">12</span><span class="st">/ 43</span></figcaption></figure>
+<figure class="slide" id="s14"><img src="slides/s14.jpg" loading="lazy" decoding="async" alt="Лист 14" width="1600" height="901" onclick="LB(this.src)"><figcaption><span class="sn">14</span><span class="st">/ 43</span></figcaption></figure></div></section>
+<section class="sect" id="zones"><div class="shead"><div class="kick">Раздел 2</div><h2>Зоны парка</h2></div><div class="deck"><figure class="slide" id="s18"><img src="slides/s18.jpg" loading="lazy" decoding="async" alt="Лист 18" width="1600" height="901" onclick="LB(this.src)"><figcaption><span class="sn">18</span><span class="st">/ 43</span></figcaption></figure>
+<figure class="slide" id="s19"><img src="slides/s19.jpg" loading="lazy" decoding="async" alt="Лист 19" width="1600" height="901" onclick="LB(this.src)"><figcaption><span class="sn">19</span><span class="st">/ 43</span></figcaption></figure>
+<figure class="slide" id="s20"><img src="slides/s20.jpg" loading="lazy" decoding="async" alt="Лист 20" width="1600" height="901" onclick="LB(this.src)"><figcaption><span class="sn">20</span><span class="st">/ 43</span></figcaption></figure>
+<figure class="slide" id="s21"><img src="slides/s21.jpg" loading="lazy" decoding="async" alt="Лист 21" width="1600" height="901" onclick="LB(this.src)"><figcaption><span class="sn">21</span><span class="st">/ 43</span></figcaption></figure>
+<figure class="slide" id="s22"><img src="slides/s22.jpg" loading="lazy" decoding="async" alt="Лист 22" width="1600" height="901" onclick="LB(this.src)"><figcaption><span class="sn">22</span><span class="st">/ 43</span></figcaption></figure>
+<figure class="slide" id="s23"><img src="slides/s23.jpg" loading="lazy" decoding="async" alt="Лист 23" width="1600" height="901" onclick="LB(this.src)"><figcaption><span class="sn">23</span><span class="st">/ 43</span></figcaption></figure>
+<figure class="slide" id="s24"><img src="slides/s24.jpg" loading="lazy" decoding="async" alt="Лист 24" width="1600" height="901" onclick="LB(this.src)"><figcaption><span class="sn">24</span><span class="st">/ 43</span></figcaption></figure>
+<figure class="slide" id="s37"><img src="slides/s37.jpg" loading="lazy" decoding="async" alt="Лист 37" width="1600" height="901" onclick="LB(this.src)"><figcaption><span class="sn">37</span><span class="st">/ 43</span></figcaption></figure></div></section>
+<section class="sect" id="pavilion"><div class="shead"><div class="kick">Раздел 2</div><h2>Павильон «Начало» и ресторан</h2></div><div class="deck"><figure class="slide" id="s28"><img src="slides/s28.jpg" loading="lazy" decoding="async" alt="Лист 28" width="1600" height="901" onclick="LB(this.src)"><figcaption><span class="sn">28</span><span class="st">/ 43</span></figcaption></figure>
+<figure class="slide" id="s30"><img src="slides/s30.jpg" loading="lazy" decoding="async" alt="Лист 30" width="1600" height="901" onclick="LB(this.src)"><figcaption><span class="sn">30</span><span class="st">/ 43</span></figcaption></figure>
+<figure class="slide" id="s31"><img src="slides/s31.jpg" loading="lazy" decoding="async" alt="Лист 31" width="1600" height="901" onclick="LB(this.src)"><figcaption><span class="sn">31</span><span class="st">/ 43</span></figcaption></figure></div></section>
+<section class="sect media" id="media"><div class="shead"><div class="kick">ArchiDigital</div><h2><span class="star">★</span> Медиачасть проекта — цифровой слой</h2></div><div class="deck"><figure class="slide" id="s15"><img src="slides/s15.jpg" loading="lazy" decoding="async" alt="Лист 15" width="1600" height="901" onclick="LB(this.src)"><figcaption><span class="sn">15</span><span class="st">/ 43</span></figcaption></figure>
+<figure class="slide" id="s26"><img src="slides/s26.jpg" loading="lazy" decoding="async" alt="Лист 26" width="1600" height="901" onclick="LB(this.src)"><figcaption><span class="sn">26</span><span class="st">/ 43</span></figcaption></figure>
+<figure class="slide" id="s29"><img src="slides/s29.jpg" loading="lazy" decoding="async" alt="Лист 29" width="1600" height="901" onclick="LB(this.src)"><figcaption><span class="sn">29</span><span class="st">/ 43</span></figcaption></figure>
+<figure class="slide" id="s32"><img src="slides/s32.jpg" loading="lazy" decoding="async" alt="Лист 32" width="1600" height="901" onclick="LB(this.src)"><figcaption><span class="sn">32</span><span class="st">/ 43</span></figcaption></figure>
+<figure class="slide" id="s33"><img src="slides/s33.jpg" loading="lazy" decoding="async" alt="Лист 33" width="1600" height="901" onclick="LB(this.src)"><figcaption><span class="sn">33</span><span class="st">/ 43</span></figcaption></figure>
+<figure class="slide" id="s34"><img src="slides/s34.jpg" loading="lazy" decoding="async" alt="Лист 34" width="1600" height="901" onclick="LB(this.src)"><figcaption><span class="sn">34</span><span class="st">/ 43</span></figcaption></figure>
+<figure class="slide" id="s35"><img src="slides/s35.jpg" loading="lazy" decoding="async" alt="Лист 35" width="1600" height="901" onclick="LB(this.src)"><figcaption><span class="sn">35</span><span class="st">/ 43</span></figcaption></figure>
+<figure class="slide" id="s41"><img src="slides/s41.jpg" loading="lazy" decoding="async" alt="Лист 41" width="1600" height="901" onclick="LB(this.src)"><figcaption><span class="sn">41</span><span class="st">/ 43</span></figcaption></figure></div></section>
+<section class="sect" id="audience"><div class="shead"><div class="kick">Раздел 3</div><h2>Аудитория и этапность</h2></div><div class="deck"><figure class="slide" id="s40"><img src="slides/s40.jpg" loading="lazy" decoding="async" alt="Лист 40" width="1600" height="901" onclick="LB(this.src)"><figcaption><span class="sn">40</span><span class="st">/ 43</span></figcaption></figure>
+<figure class="slide" id="s42"><img src="slides/s42.jpg" loading="lazy" decoding="async" alt="Лист 42" width="1600" height="901" onclick="LB(this.src)"><figcaption><span class="sn">42</span><span class="st">/ 43</span></figcaption></figure></div></section>
+<section class="sect" id="team"><div class="shead"><div class="kick">Раздел 3</div><h2>Команда</h2></div><div class="deck"><figure class="slide" id="s43"><img src="slides/s43.jpg" loading="lazy" decoding="async" alt="Лист 43" width="1600" height="901" onclick="LB(this.src)"><figcaption><span class="sn">43</span><span class="st">/ 43</span></figcaption></figure></div></section>
+
 
 <section class="dash"><div class="dash-card">
   <div class="l"><div class="k">Глубже</div>
-    <h3 class="serif">Дашборд проекта · исследования</h3>
-    <p>Полное медиа-исследование, каталог инсталляций по зонам, флагманы, AR-слой, бюджетные тиры и мониторинг референсов.</p>
+    <h3>Дашборд проекта · исследования</h3>
+    <p>Полное медиа-исследование: каталог инсталляций по зонам, флагманы, AR-слой, бюджеты и референсы.</p>
   </div>
-  <div class="dash-actions">
-    <a class="dashlink" href="https://archidigital.gitverse.site/dashboard.html" target="_blank" rel="noopener">Открыть дашборд&nbsp;→</a>
-  </div>
+  <a class="dashlink" href="https://archidigital.gitverse.site/dashboard.html" target="_blank" rel="noopener">Открыть дашборд&nbsp;→</a>
 </div></section>
 
 <footer><div class="foot">
@@ -251,19 +147,17 @@ background:var(--graph);color:#fff;border:none;cursor:pointer;font-size:18px;opa
   <span>Студия 44 · ArchiDigital · IRIS Expert · 2026</span>
 </div></footer>
 
+<div id="lb" onclick="this.style.display='none'"><img id="lbimg" src="" alt=""></div>
 <button id="top" aria-label="Наверх">↑</button>
 <script>
+function LB(s){var l=document.getElementById('lb');document.getElementById('lbimg').src=s;l.style.display='flex';}
 (function(){
   var prog=document.getElementById('prog'),top=document.getElementById('top'),header=document.querySelector('header'),lastY=0;
   function onScroll(){var h=document.documentElement.scrollHeight-innerHeight;var p=h>0?scrollY/h:0;
-    prog.style.width=(p*100)+'%';top.classList.toggle('on',scrollY>window.innerHeight);
-    var y=scrollY;if(y>80&&y>lastY){header.classList.add('hide');}else{header.classList.remove('hide');}lastY=y;}
+    prog.style.width=(p*100)+'%';top.classList.toggle('on',scrollY>innerHeight);
+    var y=scrollY;if(y>90&&y>lastY){header.classList.add('hide');}else{header.classList.remove('hide');}lastY=y;}
   addEventListener('scroll',onScroll,{passive:true});onScroll();
   top.addEventListener('click',function(){scrollTo({top:0,behavior:'smooth'});});
-  var digi=document.getElementById('digital'),btn=document.getElementById('digiBtn');
-  btn.addEventListener('click',function(){var o=digi.classList.toggle('open');
-    btn.setAttribute('aria-expanded',o?'true':'false');
-    if(o)setTimeout(function(){digi.scrollIntoView({behavior:'smooth',block:'start'});},60);});
 })();
 </script>
 </body></html>
