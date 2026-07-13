@@ -69,6 +69,25 @@ display:flex;align-items:center;justify-content:center;font-size:20px;transition
 .digi .slide img{border-color:#3a362e;box-shadow:0 10px 40px rgba(0,0,0,.4)}
 .digi .slide figcaption{color:#8f887a}.digi .slide .sn{color:var(--bone)}
 .digi-note{color:#8f887a;font-size:12.5px;padding:2px 4px 0;max-width:70ch}
+.mediadoc{max-width:1180px;margin:0 auto;padding:8px 22px 10px}
+.mediadoc .mlead{color:#d8d1c0;font-size:clamp(15px,1.9vw,18px);max-width:80ch;margin:4px 0 8px}
+.mediadoc h3{color:var(--bone);font-family:Georgia,serif;font-size:clamp(18px,2.2vw,23px);margin:26px 0 8px}
+.mediadoc p{color:#c3bbaa;max-width:80ch;margin:6px 0;font-size:15px}
+.mediadoc .mgrid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:12px 0}
+.mediadoc .mcard{background:#242119;border:1px solid #3a362e;border-left:3px solid var(--ochre);border-radius:10px;padding:15px 18px}
+.mediadoc .mcard b{color:var(--bone);display:block;margin-bottom:5px;font-size:15.5px}
+.mediadoc .mcard span{color:#b0a893;font-size:13.5px;line-height:1.5}
+.mediadoc .mzones{list-style:none;padding:0;margin:10px 0;display:grid;gap:9px}
+.mediadoc .mzones li{padding-left:16px;position:relative;color:#c3bbaa;font-size:14.5px;max-width:82ch;line-height:1.5}
+.mediadoc .mzones li::before{content:'';position:absolute;left:0;top:9px;width:6px;height:6px;border-radius:50%;background:var(--ochre2)}
+.mediadoc .mzones b{color:var(--bone)}
+.mediadoc .mlink{margin-top:22px;font-size:15px}
+.mediadoc .mlink a{color:var(--ochre2);font-weight:700;text-decoration:none;border-bottom:1px solid #4a463d}
+.mediadoc .mlink a:hover{color:#fff;border-color:var(--ochre)}
+.mediadoc .mthumbs{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:6px 0 4px}
+.mediadoc .mthumbs img{width:100%;border-radius:6px;border:1px solid #3a362e;display:block}
+.mediadoc .mthumbs-cap{color:#8f887a;font-size:12px;margin:20px 0 4px}
+@media(max-width:640px){.mediadoc .mgrid{grid-template-columns:1fr}.mediadoc .mthumbs{grid-template-columns:repeat(2,1fr)}}
 /* dashboard CTA */
 .dash{padding:56px 22px}
 .dash-card{max-width:var(--maxw);margin:0 auto;background:var(--card);border:1px solid var(--line2);
@@ -170,15 +189,50 @@ background:var(--graph);color:#fff;border:none;cursor:pointer;font-size:18px;opa
   </button>
   </div>
   <div class="digi-body">
-    <div class="in"><p class="digi-note">Цифровой слой концепции ArchiDigital — 8 листов презентации: медиафасады, проекционный и иммерсивный залы, AR-слой, фирменный стиль и контент.</p></div>
-<figure class="slide" id="s15"><img src="slides/s15.jpg" loading="lazy" decoding="async" alt="Слайд 15" width="1600" height="901"><figcaption><span class="sn">15</span><span class="st">/ 43</span></figcaption></figure>
-<figure class="slide" id="s26"><img src="slides/s26.jpg" loading="lazy" decoding="async" alt="Слайд 26" width="1600" height="901"><figcaption><span class="sn">26</span><span class="st">/ 43</span></figcaption></figure>
-<figure class="slide" id="s29"><img src="slides/s29.jpg" loading="lazy" decoding="async" alt="Слайд 29" width="1600" height="901"><figcaption><span class="sn">29</span><span class="st">/ 43</span></figcaption></figure>
-<figure class="slide" id="s32"><img src="slides/s32.jpg" loading="lazy" decoding="async" alt="Слайд 32" width="1600" height="901"><figcaption><span class="sn">32</span><span class="st">/ 43</span></figcaption></figure>
-<figure class="slide" id="s33"><img src="slides/s33.jpg" loading="lazy" decoding="async" alt="Слайд 33" width="1600" height="901"><figcaption><span class="sn">33</span><span class="st">/ 43</span></figcaption></figure>
-<figure class="slide" id="s34"><img src="slides/s34.jpg" loading="lazy" decoding="async" alt="Слайд 34" width="1600" height="901"><figcaption><span class="sn">34</span><span class="st">/ 43</span></figcaption></figure>
-<figure class="slide" id="s35"><img src="slides/s35.jpg" loading="lazy" decoding="async" alt="Слайд 35" width="1600" height="901"><figcaption><span class="sn">35</span><span class="st">/ 43</span></figcaption></figure>
-<figure class="slide" id="s41"><img src="slides/s41.jpg" loading="lazy" decoding="async" alt="Слайд 41" width="1600" height="901"><figcaption><span class="sn">41</span><span class="st">/ 43</span></figcaption></figure>
+<div class="in mediadoc">
+<p class="mlead">Цифровой слой — не экраны поверх парка, а способ услышать место. Правило одно: медиа усиливает ландшафт и умолкает перед памятником. Мы ничего не строим в грунте — свет, звук, проекция и AR ложатся поверх земли Студии 44, всё съёмное и обратимое. Дорога говорит, сопки молчат.</p>
+
+<h3>Ядро — «Скрижаль времени»</h3>
+<p>Весь парк собран в одну линию вдоль Волхова — живую световую летопись. Идёшь вдоль воды: сверху бежит год Вещего Олега, снизу — что в этот год творилось в остальном мире. Каждый поворот к зоне парка попадает в реальную дату — место становится годом. Маршрут не заканчивается зрелищем: он разрешается тишиной у сопок.</p>
+
+<h3>Четыре флагмана</h3>
+<div class="mgrid">
+<div class="mcard"><b>Скрижаль времени</b><span>Набережная, которая показывает время: световая лента годов Олега и событий мира IX века. Работает круглосуточно, только свет и звук — без единой сваи в грунт.</span></div>
+<div class="mcard"><b>Павильон «Начало» — Порог времени</b><span>Полуподземный вход в Ладогу IX века. Нейрозеркало переносит тебя в лубочное прошлое ладожанина; тактильные «слои земли» под рукой звучат и пахнут эпохой. На выходе — «ключ» к маршруту.</span></div>
+<div class="mcard"><b>AR по зонам</b><span>Сквозной AR прямо в браузере, без приложения: наводишь камеру на артефакт-метку — и пустой рельеф прорастает бытом IX века. Для тех, кто без телефона, — стационарные бинокли-AR.</span></div>
+<div class="mcard"><b>Береговая линия</b><span>Скрижаль с воды: тёплая световая строка вдоль уреза Волхова перекликается с подсветкой крепости на том берегу. Визитная карточка парка с реки.</span></div>
+</div>
+
+<h3>Медиа по зонам маршрута</h3>
+<ul class="mzones">
+<li><b>Вход с дороги</b> — «Порог времени»: из тумана раскрывается светящийся проём с рябью Волхова и силуэтами IX века; днём исчезает без следа.</li>
+<li><b>Вход с реки, пирс</b> — «Кильватер времени»: след ладьи Олега разворачивается прямо по чёрной воде — река как первая страница скрижали.</li>
+<li><b>Лес (капище)</b> — «Скрижаль тумана»: над водой встаёт стена тумана, сквозь неё на миг проступает Волхов времён Олега и тает в реку.</li>
+<li><b>Сад (поход на Царьград)</b> — «Паруса на колёсах»: идёшь сквозь полупрозрачные паруса, по ним плывут ладьи Олега, поставленные на колёса, — к Царьграду посуху.</li>
+<li><b>Поле</b> — «Ветер-партитура»: ветер в колосьях становится хоровым распевом и волной тёплого света вдоль тропы.</li>
+<li><b>Лабиринт</b> — «Тропа-вавилон»: каждый шаг рождает свет под ногой и шёпот; путь Олега как путь к центру скрижали и обратно.</li>
+<li><b>Болото (истуканы)</b> — «Сонм»: полупрозрачные световые истуканы стоят в тумане и медленно поворачивают лики вслед идущему.</li>
+<li><b>Селение / Городище</b> — пол-хронолента: шаг зажигает год, под ногами проступают очаги, плетни и тени жителей, рождается звук ремесла.</li>
+<li><b>Выгон</b> — «Тёплый бок»: положишь ладонь на тёплый бок — животное задышит и заговорит только для тебя.</li>
+<li><b>Променад «Скрижаль»</b> — хронолента Волхова: идёшь по реке времени, каждый шаг зажигает год; звук слышен только над тропой.</li>
+<li><b>Ресторан</b> — «Скатерть-хронолента»: стол оживает как страница скрижали — вокруг блюд текут орнаменты и сцены пира IX века.</li>
+<li><b>Сопки, «Олегова могила»</b> — тишина: финал не зрелище, а тишина; свет уводит взгляд к сопкам, звук гаснет до шёпота реки.</li>
+</ul>
+
+<h3>AR-слой</h3>
+<p>AR открывается по QR прямо в браузере, без установки. Наводишь камеру на фирменный артефакт-метку — и пустой рельеф прорастает бытом IX века: городище из фундаментов, капище в лесу, истуканы в болоте, дружина Олега на поле. Ничего не привязано к грунту — сцены живут в телефоне. Для тех, кто без смартфона, на видовых точках стоят стационарные бинокли-AR: тот же вид в IX век через оптический визор.</p>
+
+<h3>Фильм и проводник</h3>
+<p>В павильоне «Начало» — короткий фильм «Повесть временных лет» (≤5 мин): оживший лубок ведёт от основания Ладоги 862 к походам и смерти Вещего Олега 912. Фильм задаёт хронологию, которую зоны потом достраивают. Через весь маршрут ведёт один проводник — Ворон-летописец: генеративный аудиогид, который подхватывает твой темп и складывает историю под твой реальный путь.</p>
+
+<h3>Как это делается</h3>
+<p>Инструменты — свет, проекция, направленный звук, сенсорика и точечный AR. Свет тёплый, не бьёт в небо и безопасен для птиц; звук адресный, слышен только над тропой. Всё временное и обратимое: ни одной сваи в культурный слой, демонтаж без следа. Медиа и ПО ложатся поверх архитектуры Студии 44 — это наша зона ответственности.</p>
+
+<p class="mlink"><a href="https://archidigital.gitverse.site/dashboard.html">Полный дашборд-исследование →</a> — каталог всех инсталляций по зонам, флагманы, AR-слой, бюджеты и референсы.</p>
+
+<p class="mthumbs-cap">Те же темы — в листах презентации:</p>
+<div class="mthumbs"><img src='slides/s15.jpg' loading='lazy' alt='Лист 15'><img src='slides/s26.jpg' loading='lazy' alt='Лист 26'><img src='slides/s29.jpg' loading='lazy' alt='Лист 29'><img src='slides/s32.jpg' loading='lazy' alt='Лист 32'><img src='slides/s33.jpg' loading='lazy' alt='Лист 33'><img src='slides/s34.jpg' loading='lazy' alt='Лист 34'><img src='slides/s35.jpg' loading='lazy' alt='Лист 35'><img src='slides/s41.jpg' loading='lazy' alt='Лист 41'></div>
+</div>
   </div>
 </section>
 
